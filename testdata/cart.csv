@@ -1,0 +1,4 @@
+userId,date,products/0/productId,products/0/quantity,products/1/productId,products/1/quantity
+4,2020-03-01T00:00:00.000Z,10,2,12,3
+1,2020-03-01T00:00:00.000Z,10,2,12,3
+9,2020-03-01T00:00:00.000Z,10,2,12,3
